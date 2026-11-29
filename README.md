@@ -723,4 +723,12 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1352-product-of-the-last-k-numbers) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->

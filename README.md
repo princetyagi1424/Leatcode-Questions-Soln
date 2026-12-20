@@ -98,6 +98,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2295-replace-elements-in-an-array) |
@@ -606,6 +607,7 @@
 | [0856-score-of-parentheses](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2104-sum-of-subarray-ranges) |
 | [2390-removing-stars-from-a-string](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3174-clear-digits) |
 ## Bracket Sequences
@@ -715,6 +717,7 @@
 | ------- |
 | [0456-132-pattern](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2104-sum-of-subarray-ranges) |
 ## Heap (Priority Queue)
 |  |
 | ------- |

@@ -384,6 +384,7 @@
 | [2396-strictly-palindromic-number](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2396-strictly-palindromic-number) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -512,6 +513,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3894-traffic-signal-color) |
+| [3983-subsequence-after-one-replacement](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3983-subsequence-after-one-replacement) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## String Matching
 |  |

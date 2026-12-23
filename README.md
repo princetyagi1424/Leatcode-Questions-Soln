@@ -427,6 +427,7 @@
 | [0338-counting-bits](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0392-is-subsequence) |
 | [1025-divisor-game](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1025-divisor-game) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -498,6 +499,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1903-largest-odd-number-in-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2243-calculate-digit-sum-of-a-string) |

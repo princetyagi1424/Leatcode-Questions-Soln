@@ -1,2 +1,4 @@
 # Write your MySQL query statement below
-SELECT name FROM Customer WHERE referee_id IS NULL OR referee_id !=2;
+SELECT name 
+from Customer
+where COALESCE(referee_id, 0) != 2;

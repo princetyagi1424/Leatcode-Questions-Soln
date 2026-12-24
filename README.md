@@ -186,6 +186,7 @@
 | [0189-rotate-array](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0492-construct-the-rectangle](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0492-construct-the-rectangle) |
 | [0504-base-7](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0504-base-7) |
@@ -683,6 +684,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2396-strictly-palindromic-number) |
 ## Minimax

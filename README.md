@@ -791,6 +791,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/2076-process-restricted-friend-requests) |
 ## Least Common Multiple
 |  |

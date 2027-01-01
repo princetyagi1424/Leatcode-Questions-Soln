@@ -440,6 +440,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0349-intersection-of-two-arrays) |
 | [0456-132-pattern](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0540-single-element-in-a-sorted-array) |
@@ -809,4 +810,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/princetyagi1424/Leatcode-Questions-Soln/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
